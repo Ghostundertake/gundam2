@@ -1,0 +1,46 @@
+name: gundam
+description: "A complete Gundam Store E-commerce app."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  firebase_core: ^3.10.1
+  firebase_auth: ^5.5.0
+
+  # Firestore (Dữ liệu online)
+  cloud_firestore: ^5.6.2
+
+  # Firebase Messaging (Dùng bản ổn định theo gợi ý hệ thống)
+  firebase_messaging: ^15.2.10
+
+  # State Management & UI
+  provider: ^6.1.2
+  cached_network_image: ^3.4.1
+  shimmer: ^3.0.0
+  google_fonts: ^6.2.1
+  intl: ^0.19.0
+  
+  # Animations
+  animate_do: ^3.3.4
+  lottie: ^3.1.2
+  
+  # QR Code
+  qr_flutter: ^4.1.0
+
+  #Sign up
+  google_sign_in: ^6.2.1
+  flutter_facebook_auth: ^7.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true

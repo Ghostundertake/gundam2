@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "323015591120",
+    "project_id": "gundam-85926",
+    "storage_bucket": "gundam-85926.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:323015591120:android:15f39630ce947d9ef9cad5",
+        "android_client_info": {
+          "package_name": "com.example.gundam"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "323015591120-7r184hsjluabd4cc1g4qsvilr85eoeel.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.gundam",
+            "certificate_hash": "c8246baf0d907f8a4abc2edd3fd42855c71b9925"
+          }
+        },
+        {
+          "client_id": "323015591120-iqh685qgltdbpt2l2qpctm56eams7lfl.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBzzcbPeMxW5Khha6-rTTUrJ-YzYkyh4ko"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "323015591120-iqh685qgltdbpt2l2qpctm56eams7lfl.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "323015591120-tfutufgh0ushbt6gku9reosljk2qtk6n.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.appgundam"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
